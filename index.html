@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Joe Traynor | Industrial Engineering & Spray Technology</title>
+
+<meta name="description" content="Joe Traynor, Industrial Engineer and Senior Sales Engineer specialising in industrial spray technology, process design, verification and validation across the food and pharmaceutical industries.">
+<meta name="author" content="Joe Traynor">
+
+<meta property="og:title" content="Joe Traynor | Industrial Engineering & Spray Technology">
+<meta property="og:description" content="Industrial spray technology, process design, successful regulatory validation and manufacturing innovation.">
+<meta property="og:type" content="website">
+<meta property="og:url" id="og-url" content="https://joseptraynor-afk.github.io/engineering-portfolio/">
+<!-- Add og:image later: 1200x630 PNG matching dark theme -->
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Joe Traynor | Industrial Engineering">
+<meta name="twitter:description" content="Industrial spray technology, process engineering and validation.">
+<meta name="twitter:url" id="twitter-url" content="https://joseptraynor-afk.github.io/engineering-portfolio/">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚙️%3C/text%3E%3C/svg%3E">
+
+<script>
+try {
+    if (localStorage.getItem("theme") === "light") {
+        document.documentElement.classList.add("light");
+    }
+} catch (error) {}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --bg: #020a18;
+    --bg-grad: linear-gradient(170deg, #020a18 0%, #041028 40%, #06142e 70%, #020a18 100%);
+    --surface: rgba(8,24,56,0.85);
+    --border: rgba(0,170,255,0.12);
+    --border-glow: rgba(0,170,255,0.3);
+    --text: #d0e0f0;
+    --text-bright: #e8f0ff;
+    --text-dim: #6888aa;
+    --neon: #00aaff;
+    --cyan: #00e5ff;
+    --green: #00ff88;
+    --amber: #ffaa00;
+    --red: #ff4466;
+    --purple: #aa66ff;
+    --header: rgba(2,10,24,0.82);
+    --grid: rgba(120,180,255,0.03);
+    --shadow: rgba(0,0,0,0.22);
+    color-scheme: dark;
+}
+
+html.light {
+    --bg: #edf2f8;
+    --bg-grad: linear-gradient(170deg, #f8fafc 0%, #e8eff8 40%, #edf3fa 70%, #f8fafc 100%);
+    --surface: rgba(255,255,255,0.94);
+    --border: rgba(15,76,129,0.16);
+    --border-glow: rgba(15,76,129,0.35);
+    --text: #33475b;
+    --text-bright: #10243b;
+    --text-dim: #536b82;
+    --neon: #0065ac;
+    --cyan: #007b91;
+    --green: #087c49;
+    --amber: #996000;
+    --red: #bd2345;
+    --purple: #7144b4;
+    --header: rgba(248,250,252,0.88);
+    --grid: rgba(20,65,115,0.03);
+    --shadow: rgba(15,45,75,0.08);
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 5px;
+}
+
+a {
+    color: var(--neon);
+    text-decoration: none;
+    transition: color 0.2s, text-shadow 0.2s;
+}
+
+a:hover {
+    color: var(--cyan);
+    text-shadow: 0 0 12px var(--border-glow);
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+    background: var(--bg-grad);
+}
+
+.background::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 60px 60px;
+}
+
+.orb {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.08;
+    animation: orbit 25s ease-in-out infinite alternate;
+}
+
+.orb-one {
+    background: radial-gradient(circle, var(--neon), transparent 70%);
+    right: calc(50% + 600px);
+    top: 12%;
+}
+
+.orb-two {
+    background: radial-gradient(circle, var(--purple), transparent 70%);
+    left: calc(50% + 600px);
+    top: 45%;
+    animation-delay: -8s;
+}
+
+.orb-three {
+    background: radial-gradient(circle, var(--cyan), transparent 70%);
+    right: calc(50% + 600px);
+    bottom: 0;
+    animation-delay: -16s;
+}
+
+@keyframes orbit {
+    from {
+        transform: translate(0, -50px);
+    }
+    to {
+        transform: translate(30px, 100px);
+    }
+}
+
+.container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--header);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 70px;
+    gap: 20px;
+}
+
+.brand {
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text-bright);
+    letter-spacing: -0.02em;
+}
+
+.header-controls {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-button {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text);
+    transition: 0.2s ease;
+}
+
+.icon-button:hover {
+    border-color: var(--border-glow);
+    color: var(--cyan);
+    box-shadow: 0 0 14px var(--border-glow);
+}
+
+.icon-button svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+main, footer {
+    position: relative;
+    z-index: 1;
+}
+
+.hero {
+    padding: 78px 0 50px;
+}
+
+.eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-dim);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.eyebrow::before {
+    content: "";
+    width: 28px;
+    height: 2px;
+    background: var(--neon);
+}
+
+h1 {
+    margin: 0;
+    font-size: clamp(44px, 8vw, 78px);
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -0.065em;
+    color: var(--text-bright);
+}
+
+.credentials-line {
+    margin: 12px 0 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-dim);
+}
+
+.role {
+    color: var(--neon);
+    font-size: clamp(15px, 2.5vw, 19px);
+    font-weight: 500;
+    line-height: 1.6;
+    margin: 18px 0 28px;
+}
+
+.hero-line {
+    max-width: 740px;
+    margin: 0 0 26px;
+    font-size: clamp(24px, 4vw, 35px);
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: -0.035em;
+    color: var(--text-bright);
+}
+
+.hero-description {
+    max-width: 700px;
+    margin: 0 0 30px;
+    color: var(--text);
+}
+
+.cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 13px 22px;
+    background: var(--neon);
+    border: 1px solid var(--neon);
+    border-radius: 8px;
+    color: var(--bg);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+html.light .cta {
+    color: #ffffff;
+}
+
+.cta:hover {
+    transform: translateY(-2px);
+    background: var(--cyan);
+    border-color: var(--cyan);
+    color: var(--bg);
+    box-shadow: 0 4px 24px var(--border-glow);
+}
+
+html.light .cta:hover {
+    color: #ffffff;
+}
+
+.cta svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+
+.sector-strip {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0 0 40px;
+}
+
+.sector {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--accent);
+    border-radius: 10px;
+    padding: 20px 16px;
+}
+
+.sector-label {
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.sector-name {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-bright);
+    margin-top: 5px;
+}
+
+.sections-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 0 0 18px;
+    color: var(--text-dim);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.sections-heading::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+.panel {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 16px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px var(--shadow);
+    transition: border-color 0.25s;
+    --accent: var(--neon);
+}
+
+.panel:hover {
+    border-color: var(--border-glow);
+}
+
+.panel-heading {
+    margin: 0;
+}
+
+.panel-header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 20px 22px;
+    gap: 15px;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: var(--text-bright);
+}
+
+.panel-header:hover {
+    background: var(--grid);
+}
+
+.panel-title {
+    font-size: 18px;
+    font-weight: 650;
+    letter-spacing: -0.025em;
+}
+
+.number {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.toggle {
+    position: relative;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    margin-left: auto;
+    color: var(--text-dim);
+}
+
+.toggle::before,
+.toggle::after {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: 3px;
+    width: 14px;
+    height: 2px;
+    border-radius: 1px;
+    background: currentColor;
+    transition: transform 0.25s, opacity 0.25s;
+}
+
+.toggle::after {
+    transform: rotate(90deg);
+}
+
+.panel.open .toggle::after {
+    transform: rotate(0);
+    opacity: 0;
+}
+
+.panel-content {
+    display: grid;
+    grid-template-rows: 0fr;
+    opacity: 0;
+    transition: grid-template-rows 0.35s ease, opacity 0.25s ease;
+}
+
+.panel.open .panel-content {
+    grid-template-rows: 1fr;
+    opacity: 1;
+}
+
+.panel-clip {
+    overflow: hidden;
+    min-height: 0;
+}
+
+.panel-body {
+    margin: 0 22px;
+    padding: 22px 0 26px;
+    border-top: 1px solid var(--border);
+}
+
+.panel-body p {
+    margin: 0 0 18px;
+}
+
+.panel-body p:last-child {
+    margin-bottom: 0;
+}
+
+.panel-body strong {
+    color: var(--text-bright);
+    font-weight: 600;
+}
+
+.project-title {
+    color: var(--text-bright);
+    font-size: 23px;
+    line-height: 1.35;
+    letter-spacing: -0.035em;
+    font-weight: 700;
+    margin: 0 0 13px;
+}
+
+.project + .project {
+    margin-top: 32px;
+    padding-top: 30px;
+    border-top: 1px solid var(--border-glow);
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 10px;
+    margin-bottom: 17px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--status-color, var(--accent));
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.status::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    background: currentColor;
+    border-radius: 50%;
+}
+
+.detail-label {
+    margin: 23px 0 10px;
+    color: var(--text-dim);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.contributions {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contributions li {
+    position: relative;
+    padding: 8px 0 8px 21px;
+    border-bottom: 1px solid var(--border);
+}
+
+.contributions li:last-child {
+    border-bottom: none;
+}
+
+.contributions li::before {
+    content: "";
+    position: absolute;
+    top: 18px;
+    left: 3px;
+    width: 6px;
+    height: 6px;
+    background: var(--accent);
+    border-radius: 2px;
+}
+
+.impact {
+    margin-top: 22px;
+    padding: 16px 18px;
+    border-left: 2px solid var(--accent);
+    background: var(--grid);
+    border-radius: 0 6px 6px 0;
+    font-size: 14px;
+}
+
+.impact strong {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--accent);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.achievement {
+    margin-top: 22px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green);
+    border-radius: 8px;
+    background: var(--grid);
+}
+
+.achievement-label {
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+}
+
+.achievement p {
+    margin: 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.tag {
+    padding: 5px 11px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text-dim);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.qualification {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 19px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.qualification:first-child {
+    padding-top: 0;
+}
+
+.qualification:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.qualification-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 9px;
+    background: var(--grid);
+    border: 1px solid var(--border);
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.qualification h3 {
+    color: var(--text-bright);
+    font-size: 17px;
+    margin: 0 0 4px;
+    font-weight: 600;
+}
+
+.qualification p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.qualification-detail {
+    display: block;
+    color: var(--text-dim);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.method-flow {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 9px;
+    margin: 25px 0;
+}
+
+.method-step {
+    text-align: center;
+    padding: 16px 7px;
+    background: var(--grid);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.step-number {
+    display: block;
+    color: var(--neon);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.step-name {
+    display: block;
+    margin-top: 4px;
+    color: var(--text-bright);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 26px 0 35px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    color: var(--text-dim);
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 48px 0 38px;
+    }
+
+    .sector-strip {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding-bottom: 30px;
+    }
+
+    .sector {
+        padding: 12px 16px;
+        border-top: 1px solid var(--border);
+        border-left: 2px solid var(--accent);
+    }
+
+    .panel-header {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .panel-title {
+        font-size: 16px;
+    }
+
+    .panel-body {
+        margin: 0 16px;
+        padding: 18px 0 22px;
+    }
+
+    .project-title {
+        font-size: 20px;
+    }
+
+    .method-flow {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .method-step:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .orb {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="background" aria-hidden="true">
+    <div class="orb orb-one"></div>
+    <div class="orb orb-two"></div>
+    <div class="orb orb-three"></div>
+</div>
+
+<header>
+    <div class="container header-inner">
+        <a class="brand" href="#top">Joe Traynor</a>
+
+        <div class="header-controls">
+            <button
+                class="icon-button"
+                id="theme-toggle"
+                title="Switch to light mode"
+                aria-label="Switch to light mode">
+            </button>
+
+            <button
+                class="icon-button"
+                id="sections-toggle"
+                title="Collapse all sections"
+                aria-label="Collapse all sections">
+            </button>
+        </div>
+    </div>
+</header>
+
+<main class="container" id="top">
+
+    <section class="hero" aria-labelledby="hero-name">
+
+        <div class="eyebrow">
+            Professional Engineering Portfolio
+        </div>
+
+        <h1 id="hero-name">Joe Traynor</h1>
+
+        <p class="credentials-line">
+            BEng Industrial Engineering · PgDip Product Design Control
+        </p>
+
+        <p class="role">
+            Industrial Engineer · Senior Sales Engineer ·
+            Subject Matter Expert in Spray Technology
+        </p>
+
+        <p class="hero-line">
+            I turn spray technology into engineered industrial
+            solutions through process design, testing and validation.
+        </p>
+
+        <p class="hero-description">
+            I develop, engineer and validate industrial spray processes
+            that solve complex manufacturing problems in the food
+            and pharmaceutical industries.
+        </p>
+
+        <a href="#signature-work" class="cta" id="primary-cta">
+            Explore my work
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </a>
+
+    </section>
+
+    <div class="sector-strip">
+
+        <div class="sector" style="--accent: var(--green)">
+            <div class="sector-label">Export approval achieved</div>
+            <div class="sector-name">Beef Spray-Chill Validation</div>
+        </div>
+
+        <div class="sector" style="--accent: var(--amber)">
+            <div class="sector-label">Export validation underway</div>
+            <div class="sector-name">Pork Spray-Chill Technology</div>
+        </div>
+
+        <div class="sector" style="--accent: var(--cyan)">
+            <div class="sector-label">Final project stages</div>
+            <div class="sector-name">Pharmaceutical Spray Drying</div>
+        </div>
+
+        <div class="sector" style="--accent: var(--purple)">
+            <div class="sector-label">Process innovation</div>
+            <div class="sector-name">Pharmaceutical API Dust Suppression</div>
+        </div>
+
+    </div>
+
+    <div class="sections-heading" id="signature-work">
+        Professional Profile &amp; Signature Work
+    </div>
+
+    <!-- SECTION 1: PROFESSIONAL PROFILE -->
+
+    <section class="panel open" style="--accent: var(--neon)">
+
+        <h2 class="panel-heading">
+            <button
+                class="panel-header"
+                aria-expanded="true"
+                aria-controls="section-1">
+
+                <span class="number" aria-hidden="true">01</span>
+                <span class="panel-title">Professional Profile</span>
+                <span class="toggle" aria-hidden="true"></span>
+
+            </button>
+        </h2>
+
+        <div class="panel-content" id="section-1">
+            <div class="panel-clip">
+                <div class="panel-body">
+
+                    <p>
+                        I am an industrial engineer and senior sales
+                        engineer specialising in industrial spray
+                        technology, with a particular focus on process
+                        design, testing, verification and validation.
+                    </p>
+
+                    <p>
+                        My work combines industrial engineering,
+                        equipment specification and practical
+                        manufacturing experience to develop solutions
+                        for complex industrial applications.
+                    </p>
+
+                    <p>
+                        My experience includes successful regulatory
+                        validation of food manufacturing processes,
+                        pharmaceutical spray drying, particle-size
+                        control and the development of new industrial
+                        dust suppression techniques.
+                    </p>
+
+                    <p>
+                        I work across the development process, from
+                        identifying the engineering requirements
+                        and designing the solution through to testing,
+                        calibration, traceability and validation.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Industrial Engineering</span>
+                        <span class="tag">Spray Technology</span>
+                        <span class="tag">Process Design</span>
+                        <span class="tag">Technical Sales</span>
+                        <span class="tag">Regulatory Validation</span>
+                        <span class="tag">Manufacturing Innovation</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 2: QUALIFICATIONS -->
+
+    <section class="panel open" style="--accent: var(--cyan)">
+
+        <h2 class="panel-heading">
+            <button
+                class="panel-header"
+                aria-expanded="true"
+                aria-controls="section-2">
+
+                <span class="number" aria-hidden="true">02</span>
+                <span class="panel-title">Academic &amp; Professional Qualifications</span>
+                <span class="toggle" aria-hidden="true"></span>
+
+            </button>
+        </h2>
+
+        <div class="panel-content" id="section-2">
+            <div class="panel-clip">
+                <div class="panel-body">
+
+                    <div class="qualification">
+
+                        <div class="qualification-icon">BEng</div>
+
+                        <div>
+                            <h3>Bachelor of Engineering</h3>
+
+                            <p>
+                                Industrial Engineering
+                            </p>
+
+                            <span class="qualification-detail">
+                                Engineering degree
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="qualification">
+
+                        <div class="qualification-icon">L9</div>
+
+                        <div>
+                            <h3>Postgraduate Diploma</h3>
+
+                            <p>
+                                Product Design Control
+                            </p>
+
+                            <span class="qualification-detail">
+                                National Framework of Qualifications — Level 9
+                            </span>
+                        </div>
+
+                    </div>
+
+                    <div class="qualification">
+
+                        <div class="qualification-icon">PG</div>
+
+                        <div>
+                            <h3>Postgraduate Certification</h3>
+
+                            <p>
+                                Work Methods and Work Study
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="qualification">
+
+                        <div class="qualification-icon">CPD</div>
+
+                        <div>
+                            <h3>Additional Qualifications</h3>
+
+                            <p>
+                                Further professional and technical awards.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="impact">
+                        <strong>Applied engineering knowledge</strong>
+
+                        My academic background in industrial engineering
+                        and product design control complements my
+                        practical work in process development,
+                        verification and validation.
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 3: FOOD INDUSTRY -->
+
+    <section class="panel open" style="--accent: var(--green)">
+
+        <h2 class="panel-heading">
+            <button
+                class="panel-header"
+                aria-expanded="true"
+                aria-controls="section-3">
+
+                <span class="number" aria-hidden="true">03</span>
+                <span class="panel-title">Food Industry</span>
+                <span class="toggle" aria-hidden="true"></span>
+
+            </button>
+        </h2>
+
+        <div class="panel-content" id="section-3">
+            <div class="panel-clip">
+                <div class="panel-body">
+
+                    <!-- COMPLETED BEEF PROJECT -->
+
+                    <article class="project">
+
+                        <div class="status" style="--status-color: var(--green)">
+                            Export regulatory approval achieved
+                        </div>
+
+                        <h3 class="project-title">
+                            Beef Spray-Chill — Successful Export Validation
+                        </h3>
+
+                        <p>
+                            Led the technical aspects of a successful
+                            spray-chill validation programme in
+                            collaboration with a major UK beef producer,
+                            addressing moisture retention on beef
+                            carcasses during the chilling process.
+                        </p>
+
+                        <p>
+                            I developed the technical procedures,
+                            process documentation and supporting
+                            validation protocols used in the producer's
+                            successful regulatory application.
+                        </p>
+
+                        <p>
+                            The project achieved regulatory approval
+                            for export beef, meeting stringent
+                            requirements relating to product hygiene,
+                            moisture retention and carcass weights.
+                            The approval was achieved approximately
+                            four years ago and remains current.
+                        </p>
+
+                        <div class="detail-label">
+                            My technical contribution
+                        </div>
+
+                        <ul class="contributions">
+                            <li>
+                                Technical leadership of the spray-chill
+                                validation procedure.
+                            </li>
+
+                            <li>
+                                Development of the supporting technical
+                                documentation and validation protocols.
+                            </li>
+
+                            <li>
+                                Definition of process operating
+                                procedures and technical requirements.
+                            </li>
+
+                            <li>
+                                Collaboration with a major UK beef
+                                producer throughout the validation
+                                programme.
+                            </li>
+
+                            <li>
+                                Technical support for the successful
+                                export regulatory application submitted
+                                by the producer.
+                            </li>
+                        </ul>
+
+                        <div class="achievement">
+
+                            <div class="achievement-label">
+                                Professional recognition
+                            </div>
+
+                            <p>
+                                Following the successful beef validation,
+                                representatives of the UK Food Standards
+                                Agency (FSA) subsequently recommended
+                                that pork producers consult me when
+                                undertaking a similar validation programme.
+                            </p>
+
+                        </div>
+
+                        <div class="tags">
+                            <span class="tag">Beef Processing</span>
+                            <span class="tag">Spray Chilling</span>
+                            <span class="tag">Export Approval</span>
+                            <span class="tag">Food Hygiene</span>
+                            <span class="tag">Validation Protocols</span>
+                        </div>
+
+                    </article>
+
+                    <!-- CURRENT PORK PROJECT -->
+
+                    <article class="project">
+
+                        <div class="status" style="--status-color: var(--amber)">
+                            Export-specific validation underway
+                        </div>
+
+                        <h3 class="project-title">
+                            Pork Spray-Chill — Extending Proven Technology
+                        </h3>
+
+                        <p>
+                            Building on the successful validation work
+                            undertaken in the beef industry, I am
+                            currently involved in a major project to
+                            reduce chill loss and improve moisture
+                            retention on pork carcasses.
+                        </p>
+
+                        <p>
+                            Spray-chill technology already has regulatory
+                            acceptance in the UK and Ireland. The
+                            current validation programme addresses
+                            additional international export requirements,
+                            particularly for the Chinese market.
+                        </p>
+
+                        <p>
+                            I designed substantial elements of the
+                            spray-chill process and authored the
+                            validation protocols, incorporating
+                            technical input from a major pork producer.
+                            The process is currently undergoing testing
+                            and validation.
+                        </p>
+
+                        <div class="detail-label">
+                            My technical contribution
+                        </div>
+
+                        <ul class="contributions">
+
+                            <li>
+                                Development and design of substantial
+                                elements of the spray-chill process.
+                            </li>
+
+                            <li>
+                                Authorship of the process validation
+                                protocols in collaboration with the
+                                producer.
+                            </li>
+
+                            <li>
+                                Definition of process parameters,
+                                operating procedures and testing
+                                requirements.
+                            </li>
+
+                            <li>
+                                Technical involvement in the ongoing
+                                testing and validation programme.
+                            </li>
+
+                            <li>
+                                Application of experience gained through
+                                the successful beef export validation.
+                            </li>
+
+                        </ul>
+
+                        <div class="impact">
+
+                            <strong>Potential industrial impact</strong>
+
+                            Improved moisture retention and reduced
+                            chill loss represent a potentially
+                            multibillion-euro economic opportunity
+                            across the European pork industry through
+                            improved production yields.
+
+                        </div>
+
+                        <div class="tags">
+                            <span class="tag">Pork Processing</span>
+                            <span class="tag">Moisture Retention</span>
+                            <span class="tag">Chill-Loss Reduction</span>
+                            <span class="tag">Process Validation</span>
+                            <span class="tag">International Exports</span>
+                        </div>
+
+                    </article>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 4: PHARMACEUTICAL ENGINEERING -->
+
+    <section class="panel open" style="--accent: var(--cyan)">
+
+        <h2 class="panel-heading">
+            <button
+                class="panel-header"
+                aria-expanded="true"
+                aria-controls="section-4">
+
+                <span class="number" aria-hidden="true">04</span>
+                <span class="panel-title">Pharmaceutical Engineering</span>
+                <span class="toggle" aria-hidden="true"></span>
+
+            </button>
+        </h2>
+
+        <div class="panel-content" id="section-4">
+            <div class="panel-clip">
+                <div class="panel-body">
+
+                    <div class="status">
+                        Final stages of project
+                    </div>
+
+                    <h3 class="project-title">
+                        Pharmaceutical Spray Drying
+                    </h3>
+
+                    <p>
+                        A three-year project at a pharmaceutical
+                        manufacturing plant in Cork, involving spray
+                        nozzle specification, particle-size control,
+                        API integrity, calibrated nozzles, traceability
+                        and process validation.
+                    </p>
+
+                    <p>
+                        As a subject matter expert in spray drying,
+                        I have contributed to the project from its
+                        development stages, specifying spray nozzles
+                        to achieve the required particle size and
+                        drying characteristics of an active
+                        pharmaceutical ingredient (API).
+                    </p>
+
+                    <p>
+                        The nozzle selection and spray characteristics
+                        are integral to achieving the required product
+                        properties while maintaining the integrity
+                        of the API during the drying process.
+                    </p>
+
+                    <div class="detail-label">
+                        My technical contribution
+                    </div>
+
+                    <ul class="contributions">
+
+                        <li>
+                            Subject matter expertise in spray drying
+                            and atomisation.
+                        </li>
+
+                        <li>
+                            Specification of pharmaceutical
+                            spray-drying nozzles.
+                        </li>
+
+                        <li>
+                            Nozzle selection to achieve the required
+                            particle-size characteristics.
+                        </li>
+
+                        <li>
+                            Consideration of drying requirements
+                            and API integrity.
+                        </li>
+
+                        <li>
+                            Calibrated nozzles and equipment
+                            traceability.
+                        </li>
+
+                        <li>
+                            Technical support for process validation.
+                        </li>
+
+                    </ul>
+
+                    <div class="impact">
+
+                        <strong>Engineering objective</strong>
+
+                        A repeatable, traceable and validated
+                        pharmaceutical spray-drying process that
+                        delivers the required particle-size
+                        characteristics while maintaining
+                        product integrity.
+
+                    </div>
+
+                    <div class="tags">
+                        <span class="tag">Spray Drying</span>
+                        <span class="tag">Atomisation</span>
+                        <span class="tag">Particle Size</span>
+                        <span class="tag">API Integrity</span>
+                        <span class="tag">Calibration</span>
+                        <span class="tag">Traceability</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 5: PROCESS INNOVATION -->
+
+    <section class="panel open" style="--accent: var(--purple)">
+
+        <h2 class="panel-heading">
+            <button
+                class="panel-header"
+                aria-expanded="true"
+                aria-controls="section-5">
+
+                <span class="number" aria-hidden="true">05</span>
+                <span class="panel-title">Process Innovation</span>
+                <span class="toggle" aria-hidden="true"></span>
+
+            </button>
+        </h2>
+
+        <div class="panel-content" id="section-5">
+            <div class="panel-clip">
+                <div class="panel-body">
+
+                    <div class="status" style="--status-color: var(--amber)">
+                        Verification pending
+                    </div>
+
+                    <h3 class="project-title">
+                        Pharmaceutical API Dust Suppression
+                    </h3>
+
+                    <p>
+                        Development of a novel application of spray
+                        technology to pharmaceutical dust suppression
+                        on the exhaust side of a spray-drying process.
+                    </p>
+
+                    <p>
+                        The approach uses controlled chamber
+                        humidification to suppress airborne API dust
+                        during the removal of filter bags, addressing
+                        the potential release of pharmaceutical
+                        particles during maintenance operations.
+                    </p>
+
+                    <p>
+                        This represents a new application of spray
+                        technology within the manufacturing process.
+                        The developed solution is awaiting verification.
+                    </p>
+
+                    <div class="detail-label">
+                        My technical contribution
+                    </div>
+
+                    <ul class="contributions">
+
+                        <li>
+                            Application of spray technology to
+                            pharmaceutical dust suppression.
+                        </li>
+
+                        <li>
+                            Development of a controlled chamber
+                            humidification approach.
+                        </li>
+
+                        <li>
+                            Technical assessment of dust release
+                            during filter bag removal.
+                        </li>
+
+                        <li>
+                            Integration of the proposed solution
+                            within the existing spray-dryer process.
+                        </li>
+
+                    </ul>
+
+                    <div class="impact">
+
+                        <strong>Potential industrial impact</strong>
+
+                        Following successful verification, this
+                        approach could change how dust is controlled
+                        on the exhaust side of pharmaceutical spray
+                        dryers, with potential for adoption across
+                        multiple manufacturing sites and companies.
+
+                    </div>
+
+                    <div class="tags">
+                        <span class="tag">Dust Suppression</span>
+                        <span class="tag">Humidification</span>
+                        <span class="tag">Pharmaceutical Manufacturing</span>
+                        <span class="tag">Process Innovation</span>
+                        <span class="tag">Verification</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- SECTION 6: ENGINEERING METHODOLOGY -->
+
+    <section class="panel open" style="--accent: var(--amber)">
+
+        <h2 class="panel-heading">
+            <button
+                class="panel-header"
+                aria-expanded="true"
+                aria-controls="section-6">
+
+                <span class="number" aria-hidden="true">06</span>
+                <span class="panel-title">Engineering Methodology</span>
+                <span class="toggle" aria-hidden="true"></span>
+
+            </button>
+        </h2>
+
+        <div class="panel-content" id="section-6">
+            <div class="panel-clip">
+                <div class="panel-body">
+
+                    <p>
+                        My engineering approach combines an understanding
+                        of the manufacturing process with systematic
+                        design, testing, verification and validation.
+                    </p>
+
+                    <p>
+                        The objective is to develop practical industrial
+                        solutions supported by measurable evidence,
+                        defined procedures and reliable technical
+                        documentation.
+                    </p>
+
+                    <div class="method-flow" aria-label="Engineering methodology">
+
+                        <div class="method-step">
+                            <span class="step-number">01</span>
+                            <span class="step-name">Requirements</span>
+                        </div>
+
+                        <div class="method-step">
+                            <span class="step-number">02</span>
+                            <span class="step-name">Design</span>
+                        </div>
+
+                        <div class="method-step">
+                            <span class="step-number">03</span>
+                            <span class="step-name">Testing</span>
+                        </div>
+
+                        <div class="method-step">
+                            <span class="step-number">04</span>
+                            <span class="step-name">Verification</span>
+                        </div>
+
+                        <div class="method-step">
+                            <span class="step-number">05</span>
+                            <span class="step-name">Validation</span>
+                        </div>
+
+                    </div>
+
+                    <ul class="contributions">
+
+                        <li>
+                            <strong>Requirements:</strong>
+                            Understand the manufacturing problem,
+                            operating environment and required
+                            process outcomes.
+                        </li>
+
+                        <li>
+                            <strong>Design:</strong>
+                            Develop the process and specify
+                            appropriate spray technology and
+                            associated equipment.
+                        </li>
+
+                        <li>
+                            <strong>Testing:</strong>
+                            Assess process performance against
+                            defined technical requirements.
+                        </li>
+
+                        <li>
+                            <strong>Verification:</strong>
+                            Establish whether the design meets
+                            its specified requirements.
+                        </li>
+
+                        <li>
+                            <strong>Validation:</strong>
+                            Establish whether the process
+                            consistently fulfils its intended
+                            application.
+                        </li>
+
+                        <li>
+                            <strong>Calibration and traceability:</strong>
+                            Maintain confidence in equipment
+                            performance, measurements and
+                            supporting documentation.
+                        </li>
+
+                        <li>
+                            <strong>Regulatory requirements:</strong>
+                            Incorporate the relevant industry,
+                            hygiene and export requirements into
+                            process development and validation.
+                        </li>
+
+                    </ul>
+
+                    <div class="impact">
+
+                        <strong>Engineering principle</strong>
+
+                        Engineering innovation must be supported
+                        by evidence. A well-designed process,
+                        verified against its specifications and
+                        validated for its intended application,
+                        provides the foundation for reliable
+                        industrial implementation.
+
+                    </div>
+
+                    <div class="tags">
+                        <span class="tag">Product Design Control</span>
+                        <span class="tag">Process Engineering</span>
+                        <span class="tag">Verification &amp; Validation</span>
+                        <span class="tag">Work Methods</span>
+                        <span class="tag">Technical Documentation</span>
+                        <span class="tag">Regulatory Requirements</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <span>
+            &copy; <span id="year">2026</span> Joe Traynor
+        </span>
+        <span>Built with the AI Badge</span>
+    </div>
+</footer>
+
+<script>
+
+"use strict";
+
+const root = document.documentElement;
+
+const themeButton = document.getElementById("theme-toggle");
+const sectionsButton = document.getElementById("sections-toggle");
+const panels = Array.from(document.querySelectorAll(".panel"));
+
+const icons = {
+
+    sun: `
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M2 12h2M20 12h2
+                     M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4
+                     M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>`,
+
+    moon: `
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1
+                     9 9 0 1 0 20.9 13.35z"/>
+        </svg>`,
+
+    collapse: `
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 3l7 7 7-7M5 21l7-7 7 7"/>
+        </svg>`,
+
+    expand: `
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 10l7-7 7 7M5 14l7 7 7-7"/>
+        </svg>`
+
+};
+
+function updateThemeButton() {
+
+    const isLight = root.classList.contains("light");
+
+    themeButton.innerHTML = isLight
+        ? icons.moon
+        : icons.sun;
+
+    const label = isLight
+        ? "Switch to dark mode"
+        : "Switch to light mode";
+
+    themeButton.title = label;
+    themeButton.setAttribute("aria-label", label);
+}
+
+themeButton.addEventListener("click", () => {
+
+    const isLight = root.classList.toggle("light");
+
+    try {
+        localStorage.setItem(
+            "theme",
+            isLight ? "light" : "dark"
+        );
+    } catch (error) {}
+
+    updateThemeButton();
+});
+
+function setPanel(panel, isOpen) {
+
+    const button = panel.querySelector(".panel-header");
+    const content = panel.querySelector(".panel-content");
+
+    panel.classList.toggle("open", isOpen);
+
+    button.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+    );
+
+    content.setAttribute(
+        "aria-hidden",
+        String(!isOpen)
+    );
+
+    content.inert = !isOpen;
+}
+
+function updateSectionsButton() {
+
+    const allOpen = panels.every(
+        panel => panel.classList.contains("open")
+    );
+
+    sectionsButton.innerHTML = allOpen
+        ? icons.collapse
+        : icons.expand;
+
+    const label = allOpen
+        ? "Collapse all sections"
+        : "Expand all sections";
+
+    sectionsButton.title = label;
+    sectionsButton.setAttribute("aria-label", label);
+}
+
+panels.forEach(panel => {
+
+    const button = panel.querySelector(".panel-header");
+
+    setPanel(panel, true);
+
+    button.addEventListener("click", () => {
+
+        const isOpen = panel.classList.contains("open");
+
+        setPanel(panel, !isOpen);
+        updateSectionsButton();
+    });
+
+});
+
+sectionsButton.addEventListener("click", () => {
+
+    const allOpen = panels.every(
+        panel => panel.classList.contains("open")
+    );
+
+    panels.forEach(panel => setPanel(panel, !allOpen));
+
+    updateSectionsButton();
+});
+
+document.getElementById("primary-cta")
+    .addEventListener("click", () => {
+
+        panels.forEach(panel => setPanel(panel, true));
+
+        updateSectionsButton();
+    });
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// Customer identities are intentionally omitted.
+// Professional achievements and qualifications are based
+// on information supplied by Joe Traynor.
+// No exact beef approval date has been assumed.
+
+// Replace the URL meta attributes with the final GitHub
+// Pages URL after deployment for reliable social previews.
+// Some social crawlers do not execute JavaScript.
+
+// The actual deployment URL is used when available.
+
+if (location.protocol === "https:" ||
+    location.protocol === "http:") {
+
+    const pageUrl = new URL(location.href);
+
+    pageUrl.hash = "";
+    pageUrl.search = "";
+
+    document.getElementById("og-url")
+        .setAttribute("content", pageUrl.href);
+
+    document.getElementById("twitter-url")
+        .setAttribute("content", pageUrl.href);
+}
+
+updateThemeButton();
+updateSectionsButton();
+
+</script>
+
+</body>
+</html>
